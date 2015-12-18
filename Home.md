@@ -4,7 +4,9 @@ The obtained results are the same, they are seen by ncview like below (applying 
 
 ![](http://yagi.jreap.org/~misumi/github/151218/array.png)
 
-These codes make a 3x4 matrix.
+These codes make a 3x4 matrix. 
+
+Note that **column number** (in this case 4) corresponds to **nlon**, and **row number** (in this case 3) corresponds to **nlat**.
 
 | Languages     | Major              | Indexing Base |
 | ------------- |--------------------| --------------|
