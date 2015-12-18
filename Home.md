@@ -1,12 +1,14 @@
 This repository shows how to make an example array in a netcdf file by different languages.
 
-The obtained results are the same, they are seen by ncview like below (applying "Bi-lin" and "Inv P").
+The obtained results are the same, they are shown by ncview like below (applying "Bi-lin" and "Inv P").
 
 ![](http://yagi.jreap.org/~misumi/github/151218/array.png)
 
 These codes make a 3x4 matrix. 
 
 Note that **column number** (in this case 4) corresponds to **nlon**, and **row number** (in this case 3) corresponds to **nlat**.
+
+Summary of major and indexing base in each languages are below. Difference of major is matter when output data to a netcdf file. In case Column (left most) major, dimensions should be set as nlon, nlat, .... In case Row (right most) major, dimensions should be set as ..., nlat, nlon.
 
 | Languages     | Major              | Indexing Base |
 | ------------- |--------------------| --------------|
