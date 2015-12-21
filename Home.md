@@ -19,4 +19,4 @@ In case **Column (left most)** major, dimensions to output should be an order of
 | Python        | Row (right most)   | 0             |
 | NCL           | Row (right most)   | 0             |
 
-To output matlab matrices as they look like, define output variables with the matlab format (nlon (ncol), nlat (nrow)), and output variables with transpose.
+To output matlab matrices as they look like, define output variables with the matlab format **(nlon (ncol), nlat (nrow))**, and output variables with **transpose**. We can see them ncveiw with **Inv P**.
