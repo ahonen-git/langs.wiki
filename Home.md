@@ -19,4 +19,4 @@ In case **Column (left most)** major, dimensions to output should be an order of
 | Python        | Row (right most)   | 0             |
 | NCL           | Row (right most)   | 0             |
 
-Matlab の行列を見た目通りに netcdf に出力するには，matlab の形式（column major）で netcdf に変数を定義して，転置して変数を書き出す．
+To output matlab matrices as they look like, define output variables with the matlab format (nlon (ncol), nlat (nrow)), and output variables with transpose.
