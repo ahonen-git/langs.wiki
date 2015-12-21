@@ -10,7 +10,7 @@ Note that **column number** (in this case 4) corresponds to **nlon**, and **row 
 
 Summary of major and indexing base in each languages are below. Difference of major is matter when output data to a netcdf file.
 
-In case **Column (left most)** major, dimensions should be set as nlon, nlat, .... In **case Row (right most)** major, dimensions should be set as ..., nlat, nlon. If the data are correctly saved, the data are shown by netcdf as Row (right most) major because netcdf adapts Row major.
+In case **Column (left most)** major, dimensions to output should be an order of **nlon (ncol)**, **nlat (nrow)**, .... In **case Row (right most)** major, dimensions should be set as ..., **nlat (nrow)**, **nlon (ncol)**. If the data are correctly saved, the data are shown by netcdf as row (right most) major because netcdf adapts Row major.
 
 | Languages     | Major              | Indexing Base |
 | ------------- |--------------------| --------------|
