@@ -4,14 +4,9 @@ The obtained results are the same, they are shown by ncview like below (applying
 
 ![](http://yagi.jreap.org/~misumi/github/151218/array.png)
 
-![](http://yagi.jreap.org/~misumi/github/151218/rm.png)
-![](http://yagi.jreap.org/~misumi/github/151218/cm.png)
-
-These codes make a 3x4 matrix. 
-
 Note that **column number** (in this case 4) corresponds to **nlon**, and **row number** (in this case 3) corresponds to **nlat**.
 
-Summary of major and indexing base in each languages are below. Difference of major is matter when output data to a netcdf file.
+Summary of major and indexing base in each languages are below. Difference of major is matter when output data to a file. When output data to a file, all data are stored one dimensionally.
 
 | Languages     | Major              | Indexing Base |
 | ------------- |--------------------| --------------|
@@ -20,6 +15,19 @@ Summary of major and indexing base in each languages are below. Difference of ma
 | Python        | Row (right most)   | 0             |
 | NCL           | Row (right most)   | 0             |
 
+If an array
+
+![](http://yagi.jreap.org/~misumi/github/151218/rm.png)
+
+is stored into a file, Python and NCL store it as,
+
+![](http://yagi.jreap.org/~misumi/github/151218/rm-1d.png)
+
+
 In case **Column (left most)** major, dimensions to output should be an order of **nlon (ncol)**, **nlat (nrow)**, .... In **case Row (right most)** major, dimensions should be set as ..., **nlat (nrow)**, **nlon (ncol)**. If the data are correctly saved, the data are shown by netcdf as row (right most) major because netcdf adapts Row major.
+
+![](http://yagi.jreap.org/~misumi/github/151218/rm.png)
+![](http://yagi.jreap.org/~misumi/github/151218/cm.png)
+
 
 To output matlab matrices as they look like, define output variables with the matlab format **(nlon (ncol), nlat (nrow))**, and output variables with **transpose**. We can see them ncveiw with **Inv P**. Ncview shows 1, 1 component at left bottom by default. The Inv P option shows the matrices upside-down, which results in 1, 1 component at left top that we see in matlab and ncdump.
