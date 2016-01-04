@@ -8,6 +8,7 @@ These codes make a 3x4 matrix.
 
 Note that **column number** (in this case 4) corresponds to **nlon**, and **row number** (in this case 3) corresponds to **nlat**.
 
+![](http://yagi.jreap.org/~misumi/github/151218/row-major.png)
 
 Summary of major and indexing base in each languages are below. Difference of major is matter when output data to a netcdf file.
 
