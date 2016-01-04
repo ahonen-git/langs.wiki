@@ -8,9 +8,10 @@ These codes make a 3x4 matrix.
 
 Note that **column number** (in this case 4) corresponds to **nlon**, and **row number** (in this case 3) corresponds to **nlat**.
 
-Summary of major and indexing base in each languages are below. Difference of major is matter when output data to a netcdf file.
+![](http://yagi.jreap.org/~misumi/github/151218/column-major.png)
+![](http://yagi.jreap.org/~misumi/github/151218/row-major.png)
 
-In case **Column (left most)** major, dimensions to output should be an order of **nlon (ncol)**, **nlat (nrow)**, .... In **case Row (right most)** major, dimensions should be set as ..., **nlat (nrow)**, **nlon (ncol)**. If the data are correctly saved, the data are shown by netcdf as row (right most) major because netcdf adapts Row major.
+Summary of major and indexing base in each languages are below. Difference of major is matter when output data to a netcdf file.
 
 | Languages     | Major              | Indexing Base |
 | ------------- |--------------------| --------------|
@@ -18,5 +19,7 @@ In case **Column (left most)** major, dimensions to output should be an order of
 | Matlab        | Column (left most) | 1             |
 | Python        | Row (right most)   | 0             |
 | NCL           | Row (right most)   | 0             |
+
+In case **Column (left most)** major, dimensions to output should be an order of **nlon (ncol)**, **nlat (nrow)**, .... In **case Row (right most)** major, dimensions should be set as ..., **nlat (nrow)**, **nlon (ncol)**. If the data are correctly saved, the data are shown by netcdf as row (right most) major because netcdf adapts Row major.
 
 To output matlab matrices as they look like, define output variables with the matlab format **(nlon (ncol), nlat (nrow))**, and output variables with **transpose**. We can see them ncveiw with **Inv P**. Ncview shows 1, 1 component at left bottom by default. The Inv P option shows the matrices upside-down, which results in 1, 1 component at left top that we see in matlab and ncdump.
