@@ -5,6 +5,7 @@ The obtained results are the same, they are shown by ncview like below (applying
 ![](http://yagi.jreap.org/~misumi/github/151218/array.png)
 
 ![](http://yagi.jreap.org/~misumi/github/151218/rm.png)
+![](http://yagi.jreap.org/~misumi/github/151218/cm.png)
 
 These codes make a 3x4 matrix. 
 
