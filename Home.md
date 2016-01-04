@@ -4,6 +4,8 @@ The obtained results are the same, they are shown by ncview like below (applying
 
 ![](http://yagi.jreap.org/~misumi/github/151218/array.png)
 
+![](http://yagi.jreap.org/~misumi/github/151218/row-major.png)
+
 These codes make a 3x4 matrix. 
 
 Note that **column number** (in this case 4) corresponds to **nlon**, and **row number** (in this case 3) corresponds to **nlat**.
