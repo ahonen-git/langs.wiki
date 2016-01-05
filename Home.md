@@ -26,7 +26,7 @@ In FORTRAN and Matlab, reshaping 1D array to 2D matrix yields a column-major mat
 
 , and does not correspond to the target matrix. The easy way to avoid it is: first, create a column-major matrix having ncol, nrow
 
-![](http://yagi.jreap.org/~misumi/github/151218/tr1.png)
+![](http://yagi.jreap.org/~misumi/github/151218/tr.png)
 
 ; then transpose it.
 
