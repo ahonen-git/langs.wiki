@@ -22,7 +22,7 @@ Summary of major and indexing base in each languages are below. Difference of ma
 
 In column-major languages, simple reshaping 1D array to 2D matrix yields 
 
-![](http://yagi.jreap.org/~misumi/github/151218/cm-1d.png)
+![](http://yagi.jreap.org/~misumi/github/151218/cm.png)
 
 
 
