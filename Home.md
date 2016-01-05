@@ -19,9 +19,9 @@ If an array
 
 ![](http://yagi.jreap.org/~misumi/github/151218/rm.png)
 
-is stored into a file, Python and NCL store it as,
+is stored into a file with mathematical indexing (i,j)=(ncol, nrow), FORTRAN and Matlab store it as expected,
 
-![](http://yagi.jreap.org/~misumi/github/151218/rm-1d.png)
+![](http://yagi.jreap.org/~misumi/github/151218/cm-1d.png)
 
 while FORTRAN and Matlab store it as
 
