@@ -20,11 +20,15 @@ Summary of major and indexing base in each languages are below. Difference of ma
 | NCL           | Row (right most)   | 0             |
 
 
-In column-major languages, simple reshaping 1D array to 2D matrix yields 
+In FORTRAN and Matlab, reshaping 1D array to 2D matrix yields a column-major matrix 
 
 ![](http://yagi.jreap.org/~misumi/github/151218/cm.png)
 
+, and does not correspond to the target matrix. The easy way to avoid it is: first, create a column-major matrix having ncol, nrow
 
+![](http://yagi.jreap.org/~misumi/github/151218/tr.png)
+
+; then transpose it.
 
 If an array
 
