@@ -1,6 +1,8 @@
-This repository shows how to make an example array in a netcdf file by different languages.
+This repository shows how to make an example array
+![](http://yagi.jreap.org/~misumi/github/151218/rm.png)
+in a netcdf file by different languages.
 
-The obtained results are the same, they are shown by ncview like below (applying "Bi-lin" and "Inv P").
+They are shown by ncview like below (applying "Inv P", this is required because ncview shows an array upside-down in the vertical direction).
 
 ![](http://yagi.jreap.org/~misumi/github/151218/array.png)
 
