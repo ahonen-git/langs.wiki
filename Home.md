@@ -1,4 +1,4 @@
-This repository shows how to make a column-major matrix
+This repository shows how to make a row-major matrix
 
 ![](http://yagi.jreap.org/~misumi/github/151218/rm.png)
 
@@ -18,6 +18,13 @@ Summary of major and indexing base in each languages are below. Difference of ma
 | Matlab        | Column (left most) | 1             |
 | Python        | Row (right most)   | 0             |
 | NCL           | Row (right most)   | 0             |
+
+
+In column-major languages, simple reshaping 1D array to 2D matrix yields 
+
+![](http://yagi.jreap.org/~misumi/github/151218/cm-1d.png)
+
+
 
 If an array
 
