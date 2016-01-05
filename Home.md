@@ -8,7 +8,7 @@ They are shown by ncview like below (by applying "Inv P", because ncview display
 
 ![](http://yagi.jreap.org/~misumi/github/151218/array.png)
 
-Note that **column number** (in this case 4) corresponds to **nlon**, and **row number** (in this case 3) corresponds to **nlat**.
+Note that **column number** (in this case 4) corresponds to **dimension of X direction**, and **row number** (in this case 3) corresponds to **dimension of Y direction**.
 
 Summary of major and indexing base in each languages are below. Difference of major is matter when output data to a file. When output data to a file, all data are stored one dimensionally.
 
