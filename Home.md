@@ -4,7 +4,7 @@ This repository shows how to make an example array
 
 in a netcdf file by different languages.
 
-They are shown by ncview like below (applying "Inv P", this is required because ncview shows an array upside-down in the vertical direction).
+They are shown by ncview like below (by applying "Inv P", because ncview displays array upside-down in the vertical direction).
 
 ![](http://yagi.jreap.org/~misumi/github/151218/array.png)
 
