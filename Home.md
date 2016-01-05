@@ -1,4 +1,4 @@
-This repository shows how to make an example array
+This repository shows how to make a column-major matrix
 
 ![](http://yagi.jreap.org/~misumi/github/151218/rm.png)
 
