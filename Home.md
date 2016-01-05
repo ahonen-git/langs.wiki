@@ -23,9 +23,9 @@ is stored into a file with mathematical indexing (i,j)=(ncol, nrow), FORTRAN and
 
 ![](http://yagi.jreap.org/~misumi/github/151218/cm-1d.png)
 
-while FORTRAN and Matlab store it as
+while Python and NCL store it as
 
-![](http://yagi.jreap.org/~misumi/github/151218/cm-1d.png)
+![](http://yagi.jreap.org/~misumi/github/151218/rm-1d.png)
 
 In case **Column (left most)** major, dimensions to output should be an order of **nlon (ncol)**, **nlat (nrow)**, .... In **case Row (right most)** major, dimensions should be set as ..., **nlat (nrow)**, **nlon (ncol)**. If the data are correctly saved, the data are shown by netcdf as row (right most) major because netcdf adapts Row major.
 
