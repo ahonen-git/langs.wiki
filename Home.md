@@ -2,7 +2,7 @@ This repository shows how to make a row-major matrix
 
 ![](http://yagi.jreap.org/~misumi/github/151218/rm.png)
 
-in a netcdf file by different languages.
+in netcdf format by different languages.
 
 They are shown by ncview like below (by applying "Inv P", because ncview displays array upside-down in the vertical direction).
 
