@@ -4,7 +4,7 @@ This repository shows how to make a row-major matrix
 
 in netcdf format by different languages.
 
-They are shown by ncview like below (by applying "Inv P", because ncview displays array upside-down in the vertical direction).
+The obtained netcdf files are shown by ncview like below (by applying "Inv P", because ncview displays array upside-down in the vertical direction).
 
 ![](http://yagi.jreap.org/~misumi/github/151218/array.png)
 
