@@ -29,4 +29,4 @@ In FORTRAN and Matlab, reshaping 1D array to 2D matrix yields a column-major mat
 
 When write this matrix into a netcdf file (row-major format), write it with **(ncol, nrow)** order, **require transpose**, as FORTRAN and Matlab change leftmost subscript rapidly.
 
-In python and ncl, reshaping 1D array to 2D matrix yields the target matrix, as they are row-major languages. When write this matrix with netcdf format, write it with **(nrow, ncol)** order. as Python and ncl change rightmost subscript rapidly.
+In python and ncl, reshaping 1D array to 2D matrix yields the target matrix, as they are row-major languages. When write this matrix with netcdf format, write it with **(nrow, ncol)** order as Python and ncl change rightmost subscript rapidly.
